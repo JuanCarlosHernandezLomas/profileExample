@@ -1,0 +1,5 @@
+app:
+  secrets:
+    jksPath: "C:/certs/prod-keystore-real.jks"
+    jksPasswordEnv: "JKS_PASSWORD"
+

@@ -1,0 +1,3 @@
+app:
+  secrets:
+    txtPath: "C:/certs/local.txt"
